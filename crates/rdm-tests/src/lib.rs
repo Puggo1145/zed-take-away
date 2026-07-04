@@ -1,3 +1,5 @@
+pub mod prefix_sum;
+
 #[cfg(test)]
 mod tests {
     fn go() {
