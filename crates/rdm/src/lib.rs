@@ -1,3 +1,4 @@
+pub mod b_tree;
 pub mod prefix_sum;
 
 #[cfg(test)]
